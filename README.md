@@ -11,7 +11,7 @@ I’m a Junior IT Analyst Intern at Garden Savings Federal Credit Union and a cy
 | --- | --- |
 | [Python security checks](https://github.com/yammanyrollins12712-eng/cybersecurity-practice) | Used Codacy to investigate a hardcoded credential finding and explored how to separate configuration from Python code. |
 | [PhishGuard](https://yammany-rollins.vercel.app/#phishguard) | Wrote use cases for a team prototype and demonstrated how a student reports a suspected account compromise and gets a reference number. |
-| [MedSync](https://yammany-rollins.vercel.app/#medsync) | Built a local PHP and MariaDB prototype and tested registration, sign-in, and appointment booking. |
+| [MedSync](https://github.com/yammanyrollins12712-eng/medsync) | Built a local PHP and MariaDB prototype and tested registration, sign-in, and appointment booking. |
 | [Mini Unix Shell](https://github.com/yammanyrollins12712-eng/mini-unix-shell) | Built a shell in C on Ubuntu and tested command execution, a single pipe, and output redirection. |
 
 ## Tools I use
