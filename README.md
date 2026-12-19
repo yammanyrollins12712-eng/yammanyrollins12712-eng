@@ -1,16 +1,23 @@
-## Hi there 👋
+# Yammany Rollins
 
-<!--
-**yammanyrollins12712-eng/yammanyrollins12712-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT support · Infrastructure · Cybersecurity**  
+New Jersey · [Portfolio](https://yammany-rollins.vercel.app/) · [Résumé](https://yammany-rollins.vercel.app/Yammany_Rollins_Resume.pdf)
 
-Here are some ideas to get you started:
+I’m a Junior IT Analyst Intern at Garden Savings Federal Credit Union and a cybersecurity graduate student at Montclair State University. I work on help desk tickets, equipment inventory, and vulnerability reporting. I like taking a problem I’ve worked through and writing down the steps so the next person can solve it faster.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+| Project | What I worked on |
+| --- | --- |
+| [Python security checks](https://github.com/yammanyrollins12712-eng/cybersecurity-practice) | Used Codacy to investigate a hardcoded credential finding and explored how to separate configuration from Python code. |
+| [PhishGuard](https://yammany-rollins.vercel.app/#phishguard) | Wrote use cases for a team prototype and demonstrated how a student reports a suspected account compromise and gets a reference number. |
+| [MedSync](https://yammany-rollins.vercel.app/#medsync) | Built a local PHP and MariaDB prototype and tested registration, sign-in, and appointment booking. |
+| [Mini Unix Shell](https://yammany-rollins.vercel.app/#shell) | Built a shell in C on Ubuntu and tested command execution, a single pipe, and output redirection. |
+
+## Tools I use
+
+- **IT support** — Spiceworks, Microsoft 365, Exchange, and workstation inventory
+- **Security** — Fortra vulnerability reports, Codacy, and Wireshark
+- **Development** — Python, C, SQL, PHP, Git, and Linux
+
+I’m interested in entry-level IT support, infrastructure, and cybersecurity roles in New Jersey and New York City.
