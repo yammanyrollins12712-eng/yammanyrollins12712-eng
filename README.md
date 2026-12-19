@@ -11,6 +11,7 @@ I’m a Junior IT Analyst Intern at Garden Savings Federal Credit Union and a cy
 | --- | --- |
 | [Python security checks](https://github.com/yammanyrollins12712-eng/cybersecurity-practice) | Used Codacy to investigate a hardcoded credential finding and explored how to separate configuration from Python code. |
 | [PhishGuard](https://github.com/yammanyrollins12712-eng/phishguard) | Wrote six use cases for a team prototype and demonstrated how a student reports a suspected account compromise and gets a reference number. |
+| [AES-128 benchmarks](https://github.com/yammanyrollins12712-eng/aes-mode-benchmarks) | Timed four AES modes in Python across three message sizes and verified that all 360 decrypted messages matched the originals. |
 | [SeniorGuard](https://github.com/yammanyrollins12712-eng/seniorguard) | Built a scam awareness prototype for older adults with plain-language warnings and a simulated caregiver request. |
 | [MedSync](https://github.com/yammanyrollins12712-eng/medsync) | Built a local PHP and MariaDB prototype and tested registration, sign-in, and appointment booking. |
 | [Mini Unix Shell](https://github.com/yammanyrollins12712-eng/mini-unix-shell) | Built a shell in C on Ubuntu and tested command execution, a single pipe, and output redirection. |
